@@ -446,7 +446,7 @@ class DeliveryJob {
     // const date = this.customer.lastPurchase.date; --> poor
     // const date = this.customer.getLastPurchaseDate();  --> still wrong (tell don't ask)
     // this.warehouse.deliverPurchasesByDate(this.customer, date);
-    this.warehouse.deliverPurchase(this.customer.lastPurchase);
+    this.warehouse.deliverPurchase(this.customer.getLastPurchaseDate());
   }
 }
 ```
