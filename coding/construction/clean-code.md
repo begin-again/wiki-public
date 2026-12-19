@@ -703,7 +703,6 @@ __Additional Sources__<br>
 Should depend on abstractions, not concretions.
 
 
-
 ```ts
 // bad
 interface Database {
@@ -797,6 +796,12 @@ const sqlDatabase = new SQLDatabase();
 sqlDatabase.connect('my-url');
 const app = new App(sqlDatabase);
 ```
+
+Dependency Inversion is a design principle that encourages dependencies on abstractions rather than concrete implementations.
+
+Dependency Injection is a technique for supplying dependencies externally and is one means of implementing the Dependency Inversion Principle.
+
+Dependency Injection alone does not guarantee adherence to Dependency Inversion, since injected dependencies can still be concrete implementations.
 
 __Additional Sources__<br>
 - [wikipedia](https://en.wikipedia.org/wiki/Dependency_inversion_principle)
