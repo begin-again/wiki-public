@@ -72,7 +72,6 @@ function dumb(id){
 
 dumb()
 ```
- ![image](https://user-images.githubusercontent.com/11179873/161063245-9731d561-5f89-481a-9a4b-d872a3a65cf4.png)
 
 
 ### vertical formatting
